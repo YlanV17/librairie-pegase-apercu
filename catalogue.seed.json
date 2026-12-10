@@ -1,0 +1,637 @@
+{
+  "source": "https://www.librairie-pegase.fr/",
+  "date": "2026-12-10",
+  "note": "Sélection issue de la page d'accueil ; prix et disponibilité susceptibles de changer. Couvertures Open Library non garanties.",
+  "products": [
+    {
+      "title": "Carte cadeau 100 €",
+      "credits": "Pégase",
+      "price": 100,
+      "category": "Carte cadeau",
+      "stock": "Disponible",
+      "url": "https://www.librairie-pegase.fr/product/show/Z0100/carte-cadeau-100y",
+      "image": null,
+      "id": "Z0100"
+    },
+    {
+      "title": "Carte cadeau 25 €",
+      "credits": "Pégase",
+      "price": 25,
+      "category": "Carte cadeau",
+      "stock": "Disponible",
+      "url": "https://www.librairie-pegase.fr/product/show/Z025/carte-cadeau-25y",
+      "image": null,
+      "id": "Z025"
+    },
+    {
+      "title": "Carte cadeau 50 €",
+      "credits": "Pégase",
+      "price": 50,
+      "category": "Carte cadeau",
+      "stock": "Disponible",
+      "url": "https://www.librairie-pegase.fr/product/show/Z050/carte-cadeau-50y",
+      "image": null,
+      "id": "Z050"
+    },
+    {
+      "title": "Carte cadeau 75 €",
+      "credits": "Pégase",
+      "price": 75,
+      "category": "Carte cadeau",
+      "stock": "Disponible",
+      "url": "https://www.librairie-pegase.fr/product/show/Z075/carte-cadeau-75y",
+      "image": null,
+      "id": "Z075"
+    },
+    {
+      "id": "1000000021943",
+      "title": "TAOM TAROT DU MOUVEMENT GRAND MODELE",
+      "credits": "BARBARA VILLESANGE VINCENT FOURNOUT DYG",
+      "price": 59,
+      "category": "Oracles et tarots",
+      "stock": "Disponible",
+      "url": "https://www.librairie-pegase.fr/product/show/1000000021943/taom-tarot-du-mouvement-grand-modele",
+      "image": null
+    },
+    {
+      "id": "1000000021950",
+      "title": "TAOM TAROT DU MOUVEMENT PETIT MODELE",
+      "credits": "BARBARA VILLESANGE VINCENT FOURNOUT DYG",
+      "price": 29,
+      "category": "Oracles et tarots",
+      "stock": "Disponible",
+      "url": "https://www.librairie-pegase.fr/product/show/1000000021950/taom-tarot-du-mouvement-petit-modele",
+      "image": null
+    },
+    {
+      "id": "9782416025617",
+      "title": "DROLES D'ANIMAUX - LES COLORIAGES D'HAPPY BLOOMING",
+      "credits": "HAPPY BLOOMING EYROLLES",
+      "price": 12.5,
+      "category": "Livres",
+      "stock": "Disponible",
+      "url": "https://www.librairie-pegase.fr/product/show/9782416025617/droles-danimaux-les-coloriages-dhappy-blooming",
+      "image": "https://covers.openlibrary.org/b/isbn/9782416025617-M.jpg"
+    },
+    {
+      "id": "9782385481223",
+      "title": "JE CLARIFIE MES VALEURS",
+      "credits": "STAQUET CHRISTIAN CHRONIQUE SOCIA",
+      "price": 6,
+      "category": "Livres",
+      "stock": "Disponible",
+      "url": "https://www.librairie-pegase.fr/product/show/9782385481223/je-clarifie-mes-valeurs",
+      "image": "https://covers.openlibrary.org/b/isbn/9782385481223-M.jpg"
+    },
+    {
+      "id": "9782416024467",
+      "title": "LE YOGA AU SERVICE DE VOTRE SANTE MENTALE - UN PSYCHIATRE ET UNE YOGINI DECRYPTENT POUR VOUS LES VER",
+      "credits": "SEZNEC/LE GUELLEC EYROLLES",
+      "price": 21.9,
+      "category": "Livres",
+      "stock": "Disponible",
+      "url": "https://www.librairie-pegase.fr/product/show/9782416024467/le-yoga-au-service-de-votre-sante-mentale-un-psychiatre-et-une-yogini-decryptent-pour-vous-les-ver",
+      "image": "https://covers.openlibrary.org/b/isbn/9782416024467-M.jpg"
+    },
+    {
+      "id": "9782803465439",
+      "title": "DEMANDEZ CONSEIL AU TEMPS - DETERMINEZ LE BON MOMENT POUR TOUTES LES DECISIONS IMPORTANTES DE VOTRE",
+      "credits": "COLLECTIF CHANTECLER",
+      "price": 17.95,
+      "category": "Livres",
+      "stock": "Disponible",
+      "url": "https://www.librairie-pegase.fr/product/show/9782803465439/demandez-conseil-au-temps-determinez-le-bon-moment-pour-toutes-les-decisions-importantes-de-votre",
+      "image": "https://covers.openlibrary.org/b/isbn/9782803465439-M.jpg"
+    },
+    {
+      "id": "9791039715195",
+      "title": "L'ENFER DERRIERE LES SOURIRES - LA VIE DEVIENT PLUS FACILE QUAND ON S'ELOIGNE DE CEUX QUI LA RENDENT",
+      "credits": "DESPINOY/MASSOT GERESO",
+      "price": 24,
+      "category": "Livres",
+      "stock": "Disponible",
+      "url": "https://www.librairie-pegase.fr/product/show/9791039715195/lenfer-derriere-les-sourires-la-vie-devient-plus-facile-quand-on-seloigne-de-ceux-qui-la-rendent",
+      "image": "https://covers.openlibrary.org/b/isbn/9791039715195-M.jpg"
+    },
+    {
+      "id": "9782226507600",
+      "title": "NIKI DE SAINT PHALLE (EDITION TRILINGUE- FRANCAIS, ANGLAIS, ITALIEN) - LE JARDIN DES TAROTS - THE TA",
+      "credits": "PESAPANE ALBIN MICHEL",
+      "price": 39,
+      "category": "Livres",
+      "stock": "Disponible",
+      "url": "https://www.librairie-pegase.fr/product/show/9782226507600/niki-de-saint-phalle-edition-trilingue-francais-anglais-italien-le-jardin-des-tarots-the-ta",
+      "image": "https://covers.openlibrary.org/b/isbn/9782226507600-M.jpg"
+    },
+    {
+      "id": "9782226508553",
+      "title": "LES SIRENES ET AUTRES CHIMERES - L'ENCYCLOPEDIE DU MERVEILLEUX - TOME 10",
+      "credits": "ROUMIGUIERE ALBIN MICHEL",
+      "price": 23.9,
+      "category": "Livres",
+      "stock": "Disponible",
+      "url": "https://www.librairie-pegase.fr/product/show/9782226508553/les-sirenes-et-autres-chimeres-lencyclopedie-du-merveilleux-tome-10",
+      "image": "https://covers.openlibrary.org/b/isbn/9782226508553-M.jpg"
+    },
+    {
+      "id": "9782226513076",
+      "title": "LES VAMPIRES - L'ENCYCLOPEDIE DU MERVEILLEUX - TOME 9",
+      "credits": "PEREZ/LACOMBE ALBIN MICHEL",
+      "price": 23.9,
+      "category": "Livres",
+      "stock": "Disponible",
+      "url": "https://www.librairie-pegase.fr/product/show/9782226513076/les-vampires-lencyclopedie-du-merveilleux-tome-9",
+      "image": "https://covers.openlibrary.org/b/isbn/9782226513076-M.jpg"
+    },
+    {
+      "id": "9782415017019",
+      "title": "YOGA-THERAPIE : ACCOMPAGNER LES PATIENTS ATTEINTS DE TROUBLES NEUROLOGIQUES - AVC, PARKINSON, ALZHEI",
+      "credits": "COUDRON/MIEVILLE JACOB",
+      "price": 17.9,
+      "category": "Livres",
+      "stock": "Disponible",
+      "url": "https://www.librairie-pegase.fr/product/show/9782415017019/yogatherapie-accompagner-les-patients-atteints-de-troubles-neurologiques-avc-parkinson-alzhei",
+      "image": "https://covers.openlibrary.org/b/isbn/9782415017019-M.jpg"
+    },
+    {
+      "id": "3760325830252",
+      "title": "RESINE ESOTERRA BENJOIN NOIR DJAOUI 100G RESE-BENN100",
+      "credits": "ESOTERIX ESOTERIX",
+      "price": 7.5,
+      "category": "Objets",
+      "stock": "Disponible",
+      "url": "https://www.librairie-pegase.fr/product/show/3760325830252/resine-esoterra-benjoin-noir-djaoui-100g-resebenn100",
+      "image": null
+    },
+    {
+      "id": "3760325831013",
+      "title": "RESINE ESOTERRA GUM DAMAR 100G RESE-DAM100",
+      "credits": "ESOTERIX ESOTERIX",
+      "price": 7.5,
+      "category": "Objets",
+      "stock": "Disponible",
+      "url": "https://www.librairie-pegase.fr/product/show/3760325831013/resine-esoterra-gum-damar-100g-resedam100",
+      "image": null
+    },
+    {
+      "id": "3760325831037",
+      "title": "RESINE ESOTERA MYRRHE NOIRE 100G RESE-MYRB100",
+      "credits": "ESOTERIX ESOTERIX",
+      "price": 7.5,
+      "category": "Objets",
+      "stock": "Disponible",
+      "url": "https://www.librairie-pegase.fr/product/show/3760325831037/resine-esotera-myrrhe-noire-100g-resemyrb100",
+      "image": null
+    },
+    {
+      "id": "3760325831419",
+      "title": "RESINE ESOTERRA GOMME DE GUAR POUDRE 100G RESE-GUAR100",
+      "credits": "ESOTERIX ESOTERIX",
+      "price": 7.5,
+      "category": "Objets",
+      "stock": "Disponible",
+      "url": "https://www.librairie-pegase.fr/product/show/3760325831419/resine-esoterra-gomme-de-guar-poudre-100g-reseguar100",
+      "image": null
+    },
+    {
+      "id": "3770014215284",
+      "title": "RESINE ESOTERRA SAINT JOSEPH 100G RESE-JOS100",
+      "credits": "ESOTERIX ESOTERIX",
+      "price": 7.5,
+      "category": "Objets",
+      "stock": "Disponible",
+      "url": "https://www.librairie-pegase.fr/product/show/3770014215284/resine-esoterra-saint-joseph-100g-resejos100",
+      "image": null
+    },
+    {
+      "id": "9782017370598",
+      "title": "MON ORACLE DE POCHE : ESPRITS DE LA NATURE - 40 MESSAGES SPIRITUELS DE LA NATURE",
+      "credits": "DIVINE/REBAI LOTUS ELEPHANT",
+      "price": 9.95,
+      "category": "Oracles et tarots",
+      "stock": "Disponible",
+      "url": "https://www.librairie-pegase.fr/product/show/9782017370598/mon-oracle-de-poche-esprits-de-la-nature-40-messages-spirituels-de-la-nature",
+      "image": "https://covers.openlibrary.org/b/isbn/9782017370598-M.jpg"
+    },
+    {
+      "id": "9782253238515",
+      "title": "UTERUS",
+      "credits": "HAZARD LEAH LGF",
+      "price": 9.9,
+      "category": "Livres",
+      "stock": "Disponible",
+      "url": "https://www.librairie-pegase.fr/product/show/9782253238515/uterus",
+      "image": "https://covers.openlibrary.org/b/isbn/9782253238515-M.jpg"
+    },
+    {
+      "id": "9782253239109",
+      "title": "LA REVOLUTION DES MICROBIOTES - BUCCAL, INTESTINAL, VAGINAL",
+      "credits": "OUSSEDIK KAHINA LGF",
+      "price": 8.4,
+      "category": "Livres",
+      "stock": "Disponible",
+      "url": "https://www.librairie-pegase.fr/product/show/9782253239109/la-revolution-des-microbiotes-buccal-intestinal-vaginal",
+      "image": "https://covers.openlibrary.org/b/isbn/9782253239109-M.jpg"
+    },
+    {
+      "id": "9782385782016",
+      "title": "L'ORACLE DE LA SANTA MUERTE",
+      "credits": "SANDYTATOO.2.0 GOOD MOOD EXR",
+      "price": 27,
+      "category": "Oracles et tarots",
+      "stock": "Disponible",
+      "url": "https://www.librairie-pegase.fr/product/show/9782385782016/loracle-de-la-santa-muerte",
+      "image": "https://covers.openlibrary.org/b/isbn/9782385782016-M.jpg"
+    },
+    {
+      "id": "9782416026676",
+      "title": "LA SOMME DES PLAISIRS MINUSCULES",
+      "credits": "PELERIN/KOSZELYK EYROLLES",
+      "price": 18.9,
+      "category": "Livres",
+      "stock": "Disponible",
+      "url": "https://www.librairie-pegase.fr/product/show/9782416026676/la-somme-des-plaisirs-minuscules",
+      "image": "https://covers.openlibrary.org/b/isbn/9782416026676-M.jpg"
+    },
+    {
+      "id": "9782416027550",
+      "title": "INDOMPTABLE - REVEILLER LA FEMME LIBRE ET SAUVAGE EN SOI",
+      "credits": "CHABRILLAC ODILE EYROLLES",
+      "price": 17,
+      "category": "Livres",
+      "stock": "Disponible",
+      "url": "https://www.librairie-pegase.fr/product/show/9782416027550/indomptable-reveiller-la-femme-libre-et-sauvage-en-soi",
+      "image": "https://covers.openlibrary.org/b/isbn/9782416027550-M.jpg"
+    },
+    {
+      "id": "3660341726020",
+      "title": "KALIMBA",
+      "credits": "XXX OMSAE",
+      "price": 59,
+      "category": "Objets",
+      "stock": "Disponible",
+      "url": "https://www.librairie-pegase.fr/product/show/3660341726020/kalimba",
+      "image": null
+    },
+    {
+      "id": "3660341756560",
+      "title": "PLATEAU EN LAITON ZODIAQUE",
+      "credits": "XXX DG-EXODIF",
+      "price": 27.5,
+      "category": "Objets",
+      "stock": "Disponible",
+      "url": "https://www.librairie-pegase.fr/product/show/3660341756560/plateau-en-laiton-zodiaque",
+      "image": null
+    },
+    {
+      "id": "8719497611089",
+      "title": "GANESH SUR TRONE DE LOTUS 19X11 REF: 99980",
+      "credits": "XXXXXXXX PHOENIX",
+      "price": 49.5,
+      "category": "Objets",
+      "stock": "Disponible",
+      "url": "https://www.librairie-pegase.fr/product/show/8719497611089/ganesh-sur-trone-de-lotus-19x11-ref-99980",
+      "image": null
+    },
+    {
+      "id": "8721139295342",
+      "title": "PETITE TABLE AUTEL FLEUR DE VIE 15X15X10 REF: 2076",
+      "credits": "XXXXXXXXX PHOENIX",
+      "price": 19.95,
+      "category": "Objets",
+      "stock": "Disponible",
+      "url": "https://www.librairie-pegase.fr/product/show/8721139295342/petite-table-autel-fleur-de-vie-15x15x10-ref-2076",
+      "image": null
+    },
+    {
+      "id": "8721139298145",
+      "title": "POCHETTE VELOUR LUNE REF 1576",
+      "credits": "Inconnu MANI BHADRA",
+      "price": 14.9,
+      "category": "Objets",
+      "stock": "Sur commande",
+      "url": "https://www.librairie-pegase.fr/product/show/8721139298145/pochette-velour-lune-ref-1576",
+      "image": null
+    },
+    {
+      "id": "8721447182143",
+      "title": "STATUE DE DEESSE BLANCHE REF 17181",
+      "credits": "Inconnu MANI BHADRA",
+      "price": 14,
+      "category": "Objets",
+      "stock": "Sur commande",
+      "url": "https://www.librairie-pegase.fr/product/show/8721447182143/statue-de-deesse-blanche-ref-17181",
+      "image": null
+    },
+    {
+      "id": "8721447182488",
+      "title": "POCHETTE VELOUR BLEU LUNE REF1611",
+      "credits": "Inconnu MANI BHADRA",
+      "price": 14.9,
+      "category": "Objets",
+      "stock": "Sur commande",
+      "url": "https://www.librairie-pegase.fr/product/show/8721447182488/pochette-velour-bleu-lune-ref1611",
+      "image": null
+    },
+    {
+      "id": "3660341700501",
+      "title": "PENDENTIF LABRADORITE ARGENT 925 FORME GOUTTE GRAND MODELE",
+      "credits": "XXX OMSAE",
+      "price": 64.8,
+      "category": "Objets",
+      "stock": "Disponible",
+      "url": "https://www.librairie-pegase.fr/product/show/3660341700501/pendentif-labradorite-argent-925-forme-goutte-grand-modele",
+      "image": null
+    },
+    {
+      "id": "8719075390061",
+      "title": "ADHESIF VERRE/FENÊTRE FLEUR DE VIE 10.5CM ref S102",
+      "credits": "Inconnu PHOENIX",
+      "price": 5,
+      "category": "Objets",
+      "stock": "Disponible",
+      "url": "https://www.librairie-pegase.fr/product/show/8719075390061/adhesif-verrefenetre-fleur-de-vie-105cm-ref-s102",
+      "image": null
+    },
+    {
+      "id": "8721139293348",
+      "title": "CARNET VELOUR VERT MENTHE REF 1535",
+      "credits": "Inconnu MANI BHADRA",
+      "price": 16.75,
+      "category": "Objets",
+      "stock": "Disponible",
+      "url": "https://www.librairie-pegase.fr/product/show/8721139293348/carnet-velour-vert-menthe-ref-1535",
+      "image": null
+    },
+    {
+      "id": "8721447180064",
+      "title": "CARNET VELOUR BLEU REF 1603",
+      "credits": "Inconnu MANI BHADRA",
+      "price": 16.75,
+      "category": "Objets",
+      "stock": "Disponible",
+      "url": "https://www.librairie-pegase.fr/product/show/8721447180064/carnet-velour-bleu-ref-1603",
+      "image": null
+    },
+    {
+      "id": "8718969174114",
+      "title": "COUSSIN MEDITATION FLEUR DE VIE NOIR ET OR RÉF : 8040",
+      "credits": "XXXX PHOENIX",
+      "price": 46.9,
+      "category": "Objets",
+      "stock": "Disponible",
+      "url": "https://www.librairie-pegase.fr/product/show/8718969174114/coussin-meditation-fleur-de-vie-noir-et-or-ref-8040",
+      "image": null
+    },
+    {
+      "id": "8721139292266",
+      "title": "COUSSIN DE MEDITATION LOTUS VERT COTON BIO 33*13CM - REF : 8276",
+      "credits": "Inconnu PHOENIX",
+      "price": 46.9,
+      "category": "Objets",
+      "stock": "Sur commande",
+      "url": "https://www.librairie-pegase.fr/product/show/8721139292266/coussin-de-meditation-lotus-vert-coton-bio-3313cm-ref-8276",
+      "image": null
+    },
+    {
+      "id": "1000000020953",
+      "title": "121 ASTUCES DE SOPHROLOGIE ET AUTRES PETITS BONHEURS - POUR UNE PRATIQUE FACILE AU QUOTIDIEN",
+      "credits": "BINAY FLORENCE SOUFFLE OR",
+      "price": 4,
+      "category": "Occasion",
+      "stock": "Disponible",
+      "url": "https://www.librairie-pegase.fr/product/show/1000000020953/121-astuces-de-sophrologie-et-autres-petits-bonheurs-pour-une-pratique-facile-au-quotidien",
+      "image": null
+    },
+    {
+      "id": "1000000021646",
+      "title": "24 LUNES POUR S'INCARNER - MON CARNET POUR VIVRE EN PHASE AVEC LES CYCLES LUNAIRES",
+      "credits": "ELVIRA ISABELLE COURRIER LIVRE",
+      "price": 5,
+      "category": "Occasion",
+      "stock": "Disponible",
+      "url": "https://www.librairie-pegase.fr/product/show/1000000021646/24-lunes-pour-sincarner-mon-carnet-pour-vivre-en-phase-avec-les-cycles-lunaires",
+      "image": null
+    },
+    {
+      "id": "1000000014907",
+      "title": "300 SAVONS ARTISANAUX",
+      "credits": "BROWNING MARY MODUS VIVENDI",
+      "price": 9,
+      "category": "Occasion",
+      "stock": "Disponible",
+      "url": "https://www.librairie-pegase.fr/product/show/1000000014907/300-savons-artisanaux",
+      "image": null
+    },
+    {
+      "id": "1000000018783",
+      "title": "A LA LUMIERE DE LA CONSCIENCE",
+      "credits": "JOSETTE M ABEL ALPHEE",
+      "price": 9,
+      "category": "Occasion",
+      "stock": "Disponible",
+      "url": "https://www.librairie-pegase.fr/product/show/1000000018783/a-la-lumiere-de-la-conscience",
+      "image": null
+    },
+    {
+      "id": "1000000013771",
+      "title": "ACTIONS DES PLANETES ET LES PROCESSUS",
+      "credits": "LIEVEGOED TROIS ARCHES",
+      "price": 25,
+      "category": "Occasion",
+      "stock": "Disponible",
+      "url": "https://www.librairie-pegase.fr/product/show/1000000013771/actions-des-planetes-et-les-processus",
+      "image": null
+    },
+    {
+      "id": "1000000018615",
+      "title": "ALMA MATER L'ETERNEL FEMININ",
+      "credits": "M PHILIBERT ARQA",
+      "price": 25,
+      "category": "Occasion",
+      "stock": "Disponible",
+      "url": "https://www.librairie-pegase.fr/product/show/1000000018615/alma-mater-leternel-feminin",
+      "image": null
+    },
+    {
+      "id": "1000000012828",
+      "title": "APHORISMES BLEUTES",
+      "credits": "GRAPHOS ARQA",
+      "price": 9,
+      "category": "Occasion",
+      "stock": "Disponible",
+      "url": "https://www.librairie-pegase.fr/product/show/1000000012828/aphorismes-bleutes",
+      "image": null
+    },
+    {
+      "id": "1000000018462",
+      "title": "AROMATHERAPIE EXACTEMENT",
+      "credits": "FRANCHOMME/PENOEL ROGER JOLLOIS",
+      "price": 30,
+      "category": "Occasion",
+      "stock": "Disponible",
+      "url": "https://www.librairie-pegase.fr/product/show/1000000018462/aromatherapie-exactement",
+      "image": null
+    },
+    {
+      "id": "1000000021011",
+      "title": "AUX ETUDIANTS - TRADUCTION DE CARLO SUARES",
+      "credits": "KRISHNAMURTI JIDDU STOCK",
+      "price": 7,
+      "category": "Occasion",
+      "stock": "Disponible",
+      "url": "https://www.librairie-pegase.fr/product/show/1000000021011/aux-etudiants-traduction-de-carlo-suares",
+      "image": null
+    },
+    {
+      "id": "1000000014686",
+      "title": "B.A. - BA ENERGETIQUE VOLUME 2",
+      "credits": "GRZEGORZEWSKI PARDES",
+      "price": 7,
+      "category": "Occasion",
+      "stock": "Disponible",
+      "url": "https://www.librairie-pegase.fr/product/show/1000000014686/ba-ba-energetique-volume-2",
+      "image": null
+    },
+    {
+      "id": "1000000018790",
+      "title": "CARNETS DE ROUTE DES CHEMINS SINGULIERS DE COMPOSTELLE",
+      "credits": "KRAML ERICH CERF",
+      "price": 6,
+      "category": "Occasion",
+      "stock": "Disponible",
+      "url": "https://www.librairie-pegase.fr/product/show/1000000018790/carnets-de-route-des-chemins-singuliers-de-compostelle",
+      "image": null
+    },
+    {
+      "id": "1000000014761",
+      "title": "CONFIDENCES D'UN PRECURSEUR - LA VÉRITÉ TOME 2",
+      "credits": "ARY D Éditeur inconnu",
+      "price": 12.6,
+      "category": "Occasion",
+      "stock": "Disponible",
+      "url": "https://www.librairie-pegase.fr/product/show/1000000014761/confidences-dun-precurseur-la-verite-tome-2",
+      "image": null
+    },
+    {
+      "id": "1000000019575",
+      "title": "COURS COMPLET DE RADIESTHESIE T.2",
+      "credits": "FANGAIN JOCELYNE TRAJECTOIRE",
+      "price": 14,
+      "category": "Occasion",
+      "stock": "Disponible",
+      "url": "https://www.librairie-pegase.fr/product/show/1000000019575/cours-complet-de-radiesthesie-t2",
+      "image": null
+    },
+    {
+      "id": "1000000015942",
+      "title": "DE L'ESPRIT ANDROGYNE A L'IMMORTALITE DES ETRES POLAIRES RETROUVES",
+      "credits": "DUCOULOMBIER CALLIOPE",
+      "price": 21,
+      "category": "Occasion",
+      "stock": "Disponible",
+      "url": "https://www.librairie-pegase.fr/product/show/1000000015942/de-lesprit-androgyne-a-limmortalite-des-etres-polaires-retrouves",
+      "image": null
+    },
+    {
+      "id": "1000000020991",
+      "title": "DE LA COULEUR A LA LUMIERE. DE LA LUMIERE A L'ENERGIE",
+      "credits": "LAFFEZ M.-J & J.-P. CARISCRIPT",
+      "price": 14.9,
+      "category": "Occasion",
+      "stock": "Disponible",
+      "url": "https://www.librairie-pegase.fr/product/show/1000000020991/de-la-couleur-a-la-lumiere-de-la-lumiere-a-lenergie",
+      "image": null
+    },
+    {
+      "id": "1000000021639",
+      "title": "DIEUX ET DEESSES DE LA MYTHOLOGIE GRECQUE",
+      "credits": "RACHMUHL/GASTAUT PERE CASTOR",
+      "price": 3,
+      "category": "Occasion",
+      "stock": "Disponible",
+      "url": "https://www.librairie-pegase.fr/product/show/1000000021639/dieux-et-deesses-de-la-mythologie-grecque",
+      "image": null
+    },
+    {
+      "id": "1000000013917",
+      "title": "EN FORME AVEC LES ALIMENTS ALLEGES",
+      "credits": "CRAPELT JOESTTE LYON",
+      "price": 3.5,
+      "category": "Occasion",
+      "stock": "Indisponible",
+      "url": "https://www.librairie-pegase.fr/product/show/1000000013917/en-forme-avec-les-aliments-alleges",
+      "image": null
+    },
+    {
+      "id": "1000000020175",
+      "title": "EPITRES DE SAINT PAUL - TRADUCTION OFFICIELLE DE LA LITURGIE",
+      "credits": "BARBARIN/SAINT PAUL LETHIELLEUX",
+      "price": 4,
+      "category": "Occasion",
+      "stock": "Disponible",
+      "url": "https://www.librairie-pegase.fr/product/show/1000000020175/epitres-de-saint-paul-traduction-officielle-de-la-liturgie",
+      "image": null
+    },
+    {
+      "id": "1000000018165",
+      "title": "FATIMA et le coeur de Marie",
+      "credits": "ANTONIO MARIA MARTIN TEQUI",
+      "price": 6.9,
+      "category": "Occasion",
+      "stock": "Disponible",
+      "url": "https://www.librairie-pegase.fr/product/show/1000000018165/fatima-et-le-coeur-de-marie",
+      "image": null
+    },
+    {
+      "id": "1000000021653",
+      "title": "FETES PAIENNES : COMMENT PRATIQUER LES RITUELS ? - INTRODUCTION",
+      "credits": "GUSTIN CELESTE MERCILESLIVRES",
+      "price": 2,
+      "category": "Occasion",
+      "stock": "Disponible",
+      "url": "https://www.librairie-pegase.fr/product/show/1000000021653/fetes-paiennes-comment-pratiquer-les-rituels-y-introduction",
+      "image": null
+    },
+    {
+      "id": "1000000019315",
+      "title": "GRAND LIVRE DES ENCENS",
+      "credits": "DE L'HOSANIERE JEAN TRAJECTOIRE",
+      "price": 14.95,
+      "category": "Occasion",
+      "stock": "Disponible",
+      "url": "https://www.librairie-pegase.fr/product/show/1000000019315/grand-livre-des-encens",
+      "image": null
+    },
+    {
+      "id": "1000000020793",
+      "title": "GUIDE PRATIQUE DU JEU LA VOYANTE",
+      "credits": "BELLECOURT STEPHANIE EXCLUSIF",
+      "price": 11.55,
+      "category": "Occasion",
+      "stock": "Disponible",
+      "url": "https://www.librairie-pegase.fr/product/show/1000000020793/guide-pratique-du-jeu-la-voyante",
+      "image": null
+    },
+    {
+      "id": "1000000018608",
+      "title": "IMAGES DE COMTEMPLATION ASTROLOGIQUE ET HOMEOPATHIQUE POUR LE DIAGNOSTIC ET LA THERAPIE DES MALADIES",
+      "credits": "DOBEREINER PRESENCE",
+      "price": 19,
+      "category": "Occasion",
+      "stock": "Disponible",
+      "url": "https://www.librairie-pegase.fr/product/show/1000000018608/images-de-comtemplation-astrologique-et-homeopathique-pour-le-diagnostic-et-la-therapie-des-maladies",
+      "image": null
+    },
+    {
+      "id": "1000000017410",
+      "title": "INITIATION A LA LUMIERE D'ORIENT",
+      "credits": "FIESCHI EDMOND ACV LYON",
+      "price": 19,
+      "category": "Occasion",
+      "stock": "Disponible",
+      "url": "https://www.librairie-pegase.fr/product/show/1000000017410/initiation-a-la-lumiere-dorient",
+      "image": null
+    }
+  ]
+}
